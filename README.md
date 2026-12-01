@@ -1,8 +1,8 @@
 # makefun-u-aldy998-one-word-monday-5ee29a92
 
 [![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
-[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/witty-pika-20/makefun-u-aldy998-one-word-monday-5ee29a92/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
-[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/witty-pika-20/makefun-u-aldy998-one-word-monday-5ee29a92/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/endog-ai/makefun-u-aldy998-one-word-monday-5ee29a92/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/endog-ai/makefun-u-aldy998-one-word-monday-5ee29a92/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
 
 One word for my Monday: **Autopilot**. Monday morning runs on autopilot — half asleep, brain not switched on yet, the body going through the motions on muscle memory (alarm, shower, keys, desk) while the week gets going without waiting for me to catch up. That is the whole entry: one word, nine letters, nothing else.
 
